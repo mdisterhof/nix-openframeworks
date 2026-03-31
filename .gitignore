@@ -1,0 +1,23 @@
+# Nix
+result
+result-*
+.dirlocals
+.envrc
+.flake-env
+
+# IDE
+.vscode
+.idea
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Build
+dist/
+build/
+*.o
+*.a
